@@ -9,3 +9,5 @@ venv/
 
 # pyenv
 .python-version
+config.bat
+node_modules
